@@ -79,7 +79,7 @@ export const register = onRequest(
       return;
     }
 
-    const allowed = ['Gido', 'Gido-Touch', 'Gido-Touch-Mini', 'Grain-Link', 'Bridge-Ground'];
+    const allowed = ['Gido', 'Gido-Touch', 'Gido-Touch-Mini', 'Grain-Link', 'WONDER-MAP-TOUCH', 'Bridge-Ground'];
     if (!allowed.includes(appName)) {
       res.status(400).json({ error: `Invalid appName. Allowed: ${allowed.join(', ')}` });
       return;
