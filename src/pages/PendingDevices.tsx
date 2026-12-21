@@ -20,6 +20,7 @@ const appBadge: Record<AppName, string> = {
   'Gido-Touch':     'text-red-400    bg-red-500/10    ring-1 ring-red-500/20',
   'Gido-Touch-Mini':'text-green-400  bg-green-500/10  ring-1 ring-green-500/20',
   'Grain-Link':     'text-orange-400 bg-orange-500/10 ring-1 ring-orange-500/20',
+  'WONDER-MAP-TOUCH':'text-pink-400   bg-pink-500/10   ring-1 ring-pink-500/20',
   'Bridge-Ground':  'text-purple-400 bg-purple-500/10 ring-1 ring-purple-500/20',
 };
 
