@@ -487,7 +487,7 @@ export default {
         return jsonRes({ error: 'Missing required fields: appName, hostname, ip' }, 400);
       }
 
-      const allowed = ['Gido', 'Gido-Touch', 'Gido-Touch-Mini', 'Grain-Link', 'Bridge-Ground'];
+      const allowed = ['Gido', 'Gido-Touch', 'Gido-Touch-Mini', 'Grain-Link', 'WONDER-MAP-TOUCH', 'Bridge-Ground'];
       if (!allowed.includes(appName)) {
         return jsonRes({ error: `Invalid appName. Allowed: ${allowed.join(', ')}` }, 400);
       }

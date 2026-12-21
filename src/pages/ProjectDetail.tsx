@@ -117,7 +117,7 @@ function UptimeClock({ uptimeSecs, lastSeen, status }: { uptimeSecs: number; las
 }
 
 
-const APP_OPTIONS: AppName[] = ['Gido', 'Gido-Touch', 'Gido-Touch-Mini', 'Grain-Link', 'Bridge-Ground'];
+const APP_OPTIONS: AppName[] = ['Gido', 'Gido-Touch', 'Gido-Touch-Mini', 'Grain-Link', 'WONDER-MAP-TOUCH', 'Bridge-Ground'];
 
 const APP_SORT_ORDER = Object.fromEntries(APP_OPTIONS.map((app, i) => [app, i])) as Record<string, number>;
 
@@ -126,6 +126,7 @@ const APP_BADGE_STYLE: Record<string, string> = {
   'Gido-Touch':     'bg-red-500/15 text-red-400 ring-red-500/30',
   'Gido-Touch-Mini':'bg-green-500/15 text-green-400 ring-green-500/30',
   'Grain-Link':     'bg-orange-500/15 text-orange-400 ring-orange-500/30',
+  'WONDER-MAP-TOUCH':'bg-pink-500/15 text-pink-400 ring-pink-500/30',
   'Bridge-Ground':  'bg-purple-500/15 text-purple-400 ring-purple-500/30',
 };
 
